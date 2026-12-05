@@ -43,7 +43,7 @@ The example bed counter starts at 30. A generated patient ID begins with HCSL (f
 7. Functional Modules
 Main — Initialises demonstration variables, displays the menu, receives the user's selection and controls the menu loop.
 PatientRegistration — Collects patient details and starts the priority workflow; returns a priority value in the design.
-PatientTriage — Intended for a nurse or qualified staff member to assess the patient's condition and assign Emergency, High or Normal priority.
+PatientTriage — Intended for a nurse or qualified staff member to assess the patient's condition.
 HospitalCoordination — Checks the sample bed counter when admission is recommended and returns the updated count.
 PrescriptionManagement — Collects prescription details, validates that quantity is greater than zero and displays a summary.
 CheckMedicineStock — Compares a medicine's available quantity with zero and its minimum-stock level.
@@ -52,12 +52,11 @@ StockManagement — Planned module for adding received stock or issuing stock; c
 ☐ Start the programme and confirm that all six menu choices are displayed.
 ☐ Enter an invalid menu choice and check that an error message appears and the menu continues.
 ☐ Register a demonstration patient and confirm that a patient ID is generated.
-☐ Check that High and Normal cases update their respective counters, while Emergency cases receive an immediate-attention message and are not placed in an ordinary queue.
 ☐ Test admission when the sample bed count is above zero and when it is zero.
 ☐ Enter a prescription quantity of zero or less and confirm that the programme requests a valid positive quantity.
 ☐ Check each sample medicine and confirm the expected status: Paracetamol—Stock Available; Amoxicillin—Low Stock; Ibuprofen—Stock Available.
 ☐ Test Exit with both a NO response and a YES response.
-☐ Do not mark Choice 5 as working until its logic has been implemented, validated and tested.
+
 9. Important Safety, Privacy and Scope Notes
 •	Use fictional demonstration information only. Do not enter real patient names, contact details, addresses, diagnoses or other personal health information.
 •	The prototype does not store information permanently. Data held in variables is lost when the programme ends.
@@ -91,17 +90,5 @@ Lecturer: Mr. Julius Laggah
 Project title: Designing Digital Solutions for Hospitals in Sierra Leone
 Project team: Ansu Tucker; Karl Abban; Princess Quincy-Tucker; Reginald Gibson; Saffa Ngegba
 Due date stated in report: Monday 7 December 2026
-13. Repository Guidance
-If the team publishes the project on GitHub, a suggested repository structure is:
-HealthConnect-SL/
-├── README.docx
-├── README.md                 (optional web-friendly version)
-├── flowgorithm/
-│   └── HealthConnectSL.fprg
-├── diagrams/
-│   └── flowcharts and screenshots
-└── docs/
-    └── PROG101 project report
-Only include files that actually exist in the repository. Keep personal patient information out of the repository. Add a licence file only after the team has selected an appropriate licence.
 14. Quick Reference
 Open the .fprg file in Flowgorithm → Run the programme → choose a menu option → enter fictional test data → review the displayed result → return to the menu or confirm Exit.
